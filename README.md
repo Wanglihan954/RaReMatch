@@ -8,6 +8,12 @@ This is the official repository for our AAAI 2027 [paper](#) “RaReMatch: Redun
 
 RaReMatch is an efficient semi-dense image matcher that jointly reduces redundancy in cross-image feature propagation and coarse correlation construction.
 
+<p align="center">
+  <img src="assets/figs/framework.svg" alt="RaReMatch framework" width="95%">
+  <br>
+  <em>Overview of the RaReMatch framework.</em>
+</p>
+
 ## Acknowledgments
 
 Our work builds upon [JamMa](https://github.com/leoluxxx/JamMa), which is partially based on [LoFTR](https://github.com/zju3dv/LoFTR) and [XoFTR](https://github.com/OnderT/XoFTR). We also acknowledge [SLiM](https://github.com/Band-127/SLiM) for its valuable inspiration.
