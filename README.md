@@ -1,20 +1,15 @@
 # RaReMatch: Redundancy-Aware Semi-Dense Matching via Pair-Conditioned Correlation Reduction
 
-**AAAI 2027**
+[![conference](https://img.shields.io/badge/Conference-AAAI%202027-blue)](https://aaai.org/)
+[![paper](https://img.shields.io/badge/Paper-AAAI%202027-red)](#)
+[![star](https://img.shields.io/github/stars/Wanglihan954/RaReMatch)](https://github.com/Wanglihan954/RaReMatch)
 
-Lihan Wang, Zhenglang Chen, Yunpeng Yin, Zhaoshen He,
-Qi Li, Ziqian Liang, Xinqiang He, Zhuowei Wang\*, Lianglun Cheng
+This is the official repository for our AAAI 2027 [paper](#) “RaReMatch: Redundancy-Aware Semi-Dense Matching via Pair-Conditioned Correlation Reduction”.
 
-Guangdong University of Technology, China
-
-\* Corresponding author.
+RaReMatch is an efficient semi-dense image matcher that jointly reduces redundancy in cross-image feature propagation and coarse correlation construction.
 
 ## Acknowledgments
 
-We thank the authors of the following projects for their
-valuable contributions and inspiration:
+Our work builds upon [JamMa](https://github.com/leoluxxx/JamMa), which is partially based on [LoFTR](https://github.com/zju3dv/LoFTR) and [XoFTR](https://github.com/OnderT/XoFTR). We also acknowledge [SLiM](https://github.com/Band-127/SLiM) for its valuable inspiration.
 
-- [LoFTR](https://github.com/zju3dv/LoFTR)
-- [XoFTR](https://github.com/OnderT/XoFTR)
-- [JamMa](https://github.com/leoluxxx/JamMa)
-- [SLiM](https://github.com/Band-127/SLiM)
+We are grateful to the authors for their excellent work and contributions to the research community.
