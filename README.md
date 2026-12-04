@@ -2,7 +2,7 @@
 
 [![conference](https://img.shields.io/badge/Conference-AAAI%202027-blue)](https://aaai.org/)
 [![paper](https://img.shields.io/badge/Paper-AAAI%202027-red)](#)
-[![star](https://img.shields.io/github/stars/Wanglihan954/RaReMatch)](https://github.com/Wanglihan954/RaReMatch)
+[![star](https://img.shields.io/github/stars/Wanglihan954/RaReMatch?v=2)](https://github.com/Wanglihan954/RaReMatch)
 
 This is the official repository for our AAAI 2027 [paper](#) “RaReMatch: Redundancy-Aware Semi-Dense Matching via Pair-Conditioned Correlation Reduction”.
 
