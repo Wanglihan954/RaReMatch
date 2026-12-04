@@ -10,8 +10,6 @@ RaReMatch is an efficient semi-dense image matcher that jointly reduces redundan
 
 <p align="center">
   <img src="assets/figs/framework.svg" alt="RaReMatch framework" width="95%">
-  <br>
-  <em>Overview of the RaReMatch framework.</em>
 </p>
 
 ## Acknowledgments
